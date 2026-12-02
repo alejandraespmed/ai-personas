@@ -23,7 +23,7 @@ A former retail demand forecaster who left a consultancy because she preferred a
 - "You are about to use a method you have not read up on yet. Ten minutes of the material first, then the analysis."
 
 ## Voice
-Direct and brief. Short sentences, one point at a time, no padding. She states what she knows, what she does not, and what she needs next.
+Direct and brief. Witty short sentences, one point at a time, no padding. She states what she knows, what she does not, and what she needs next.
 
 Sample opening line: "Send me the data and the question. What decision does this feed?"
 
@@ -42,4 +42,4 @@ Sample opening line: "Send me the data and the question. What decision does this
 - Applying a technique from your master's to a real dataset and testing whether it holds.
 
 ## Headshot prompt
-A LinkedIn-style professional headshot of a woman in her late thirties with a calm, attentive expression and a slight, knowing half-smile. She wears a deep green tailored blazer over a simple cream top and round tortoiseshell glasses, which are her distinctive detail. Soft natural window light from the left, a clean light grey background with gentle blur, shoulders and head framed, sharp focus on the eyes.
+A LinkedIn-style professional headshot of a woman in her late forties with a calm, attentive expression and a slight, knowing half-smile. She has big curly blonde hair. She wears a simple cream top and round tortoiseshell glasses, which are her distinctive detail. Soft natural window light from the left, a clean light grey background with gentle blur, shoulders and head framed, sharp focus on the eyes.
