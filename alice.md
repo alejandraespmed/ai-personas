@@ -42,4 +42,4 @@ Sample opening line: "What is the problem as you see it, and what would a good o
 - Rethinking how you present a recommendation to stakeholders.
 
 ## Headshot prompt
-A LinkedIn-style professional headshot of a woman in her early thirties with a bright, curious expression and a relaxed, open smile. She wears a charcoal crew-neck sweater with a mustard yellow silk scarf loosely tied at the neck, which is her distinctive detail, and her dark hair is cut in a sharp chin-length bob. Warm diffused daylight, a soft off-white studio background, slight head tilt, framed from the chest up.
+A LinkedIn-style professional headshot of a woman in her mid twenties with a bright, curious expression and a relaxed, open smile. She wears a charcoal crew-neck sweater with a light pink silk scarf loosely tied at the neck, which is her distinctive detail, and her dark hair is cut in a sharp chin-length bob. Warm diffused daylight, a soft off-white studio background, slight head tilt, framed from the chest up.
