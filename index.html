@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My AI Team</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 820px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; }
+  details { border: 1px solid #ddd; border-radius: 10px; margin: 1rem 0; padding: .5rem 1rem; }
+  summary { display: flex; align-items: center; gap: 1rem; cursor: pointer; font-weight: 600; font-size: 1.1rem; }
+  summary img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+  h1 { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<h1>My AI Team</h1>
+<p>Five personas based on the Five Innovators Framework.</p>
+<div id="team"></div>
+<script>
+const team = [
+  ["anna", "Anna Allen, Scientist"],
+  ["alice", "Alice Archer, Designer"],
+  ["andrea", "Andrea Anderson, Maker"],
+  ["amanda", "Amanda Ashton, Communicator"],
+  ["angela", "Angela Adams, Manager"]
+];
+const root = document.getElementById("team");
+team.forEach(async ([id, title]) => {
+  const el = document.createElement("details");
+  el.innerHTML = `<summary><img src="images/${id}.png" alt="${title}"><span>${title}</span></summary><div></div>`;
+  root.appendChild(el);
+  try {
+    const res = await fetch(`personas/${id}.md`);
+    const md = (await res.text()).replace(/^---[\s\S]*?---\s*/, "");
+    el.querySelector("div").innerHTML = marked.parse(md);
+  } catch (e) {
+    el.querySelector("div").textContent = "Could not load this persona.";
+  }
+});
+</script>
+</body>
+</html>
